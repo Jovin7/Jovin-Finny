@@ -32,7 +32,7 @@ const greeting = {
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "",
+  github: "https://github.com/Jovin7",
   linkedin: "https://linkedin.com/in/jovinfinny",
   gmail: "jovinfy@gmail.com",
   gitlab: "",
