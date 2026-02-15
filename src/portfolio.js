@@ -23,7 +23,7 @@ const greeting = {
   username: "Jovin Finny",
   title: "Hi all, I'm Jovin",
   subTitle: emoji(
-    "Skilled Unity XR Developer with 4+ years of experience building immersive VR, AR, and MR applications using C, Unity, and cross-platform deployment for WebGL, Android, and Oculus."
+    "Skilled Unity XR Developer with 4+ years of experience building immersive VR, AR, and MR applications using C#, Unity, and cross-platform deployment for WebGL, Android, and Oculus."
   ),
   resumeLink: "", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
@@ -195,25 +195,28 @@ const openSource = {
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Key Projects",
+  title: "Recent Projects",
   subtitle: "IMMERSIVE SIMULATIONS AND TOOLS",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"), // Placeholder
-      projectName: "MR Lathe Simulation",
-      projectDesc: "Interactive Mixed Reality training ensuring safety compliance and operational proficiency for lathe machines.",
+      image: require("./assets/images/Mako Logo.png"),
+      projectName: "MR FireSafety Training",
+      projectDesc: "The project showcases how real-world sensor data can be connected to a Unity-based MR environment to visualize fire hazards, trigger alerts, and guide users through safety procedures. This concept can be applied to industrial training, smart buildings, and workplace safety simulations.",
+      video: "https://www.youtube.com/embed/kE65v-cQvOM",
       footerLink: []
     },
     {
-      image: require("./assets/images/nextuLogo.webp"), // Placeholder
-      projectName: "Trishna VR",
-      projectDesc: "Immersive VR experience featuring Rocket Launch and Solar System modules for educational exploration.",
+      image: require("./assets/images/Mako Logo.png"),
+      projectName: "Warehouse VR Training",
+      projectDesc: "The training module covers real-world warehouse scenarios including PPE usage, routine work procedures, lathe machine operation, goods handling/delivery workflow, and fire safety awareness. The goal is to improve learning, reduce risk, and provide hands-on practice without real-world hazards.",
+      video: "https://www.youtube.com/embed/nFPYpIjCIFY",
       footerLink: []
     },
     {
-      image: require("./assets/images/pwaLogo.webp"), // Placeholder
-      projectName: "Asian Paints Customization",
-      projectDesc: "Built interactive VR home customization tool with dynamic content updates and REST API integration.",
+      image: require("./assets/images/pwaLogo.webp"),
+      projectName: "Asian Paints Customization Tool",
+      projectDesc: "The application fetches live data such as paint shades, textures, and design options through Asian Paints APIs and applies them dynamically to 3D environments. The experience supports both traditional keyboard/mouse interaction and immersive VR controls for a more engaging design exploration.",
+      video: "https://www.youtube.com/embed/GLusofG-fZE", // YouTube embed URL – optional
       footerLink: []
     }
   ],

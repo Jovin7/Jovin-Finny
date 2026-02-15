@@ -43,7 +43,20 @@ export default function StartupProject() {
                       : "project-card project-card-light"
                   }
                 >
-                  {project.image ? (
+                  {project.video ? (
+                    <div className="project-video-wrapper">
+                      <iframe
+                        width="560"
+                        height="315"
+                        src={project.video}
+                        title={`${project.projectName} video`}
+                        frameBorder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowFullScreen
+                        className="project-video-iframe"
+                      />
+                    </div>
+                  ) : project.image ? (
                     <div className="project-image">
                       <img
                         src={project.image}
